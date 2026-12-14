@@ -21,8 +21,7 @@ python run_queries.py
 
 ```
 ##  For which SQL Concept uesd 
-| No. | SQL concept | Query |
-|---|---|---|---|
+
 | 1 | SELECT | Display all customers 
 | 2 | WHERE | Find orders above ₹1,000 
 | 3 | ORDER BY | Sort orders by amount 
